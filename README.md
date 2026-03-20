@@ -80,7 +80,7 @@ Admin membantu operasional toko.
 - Produk terlaris  
 - Stok barang paling sedikit  
 
-## 🗂️ Manajemen Data
+## Manajemen Data
 - Kelola kategori  
 - Kelola satuan  
 - Kelola produk  
