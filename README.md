@@ -1,75 +1,151 @@
-Brief Sistem POS Laundry (Single Role: Kasir)
-Role: Kasir
-Kasir bertanggung jawab untuk mengelola seluruh operasional transaksi laundry mulai dari penerimaan barang hingga pembayaran dan pengambilan.
-________________________________________
-1. Dashboard
-Menampilkan ringkasan aktivitas laundry:
-•	Total transaksi hari ini
-•	Total cucian masuk
-•	Total cucian selesai
-•	Total pendapatan hari ini
-•	Jumlah customer
-•	Transaksi yang masih proses
-•	Transaksi yang sudah selesai / diambil
-________________________________________
-2. Manajemen Data
-Customer
-•	Tambah data customer
-•	Edit data customer
-•	Hapus data customer
-•	Cari customer (berdasarkan nama / no HP)
-Layanan Laundry
-•	Tambah jenis layanan (contoh: Cuci Kering, Cuci Setrika, Setrika saja)
-•	Atur harga per kg / per item
-•	Tentukan estimasi selesai (hari / jam)
-________________________________________
-3. Transaksi Laundry
-Fitur utama sistem:
-•	Input transaksi baru
-•	Pilih / tambah customer
-•	Pilih jenis layanan
-•	Input berat (kg) atau jumlah item
-•	Hitung otomatis total harga
-•	Tambahkan catatan (misal: noda khusus, prioritas, dll)
-•	Tentukan tanggal selesai
-•	Status transaksi:
-o	Diproses
-o	Selesai
-o	Diambil
-•	Cetak nota (struk thermal)
-•	Simpan transaksi
-________________________________________
-4. Pembayaran
-•	Pilih metode pembayaran:
-o	Cash
-o	Transfer
-•	Status pembayaran:
-o	Belum bayar
-o	Sudah bayar
-•	Bisa bayar di awal atau saat pengambilan
-________________________________________
-5. Manajemen Status Laundry
-•	Melihat daftar laundry:
-o	Sedang diproses
-o	Sudah selesai
-o	Sudah diambil
-•	Update status laundry
-•	Notifikasi (opsional):
-o	Laundry sudah selesai
-________________________________________
-6. Laporan
-•	Laporan transaksi harian
-•	Laporan pendapatan per periode
-•	Laporan layanan paling sering digunakan
-•	Laporan customer
-________________________________________
-7. Cetak
-•	Cetak nota laundry
-•	Format struk:
-o	Nama customer
-o	Layanan
-o	Berat / item
-o	Total harga
-o	Tanggal masuk & selesai
-•	Support printer thermal
+# Sistem POS Apotek (Multi Role)
+
+Sistem Point of Sale (POS) berbasis web untuk apotek yang digunakan untuk mengelola penjualan, pembelian, stok obat, serta laporan secara terintegrasi.
+
+---
+
+## Role Pengguna
+
+Sistem memiliki 3 level pengguna:
+
+- **Super Admin** → Akses penuh terhadap seluruh sistem  
+- **Admin** → Mengelola operasional data dan stok  
+- **Kasir** → Melakukan transaksi penjualan  
+
+---
+
+#  1. Super Admin
+
+Super Admin memiliki akses penuh terhadap seluruh fitur sistem.
+
+##  Dashboard
+- Total barang terjual  
+- Jumlah produk  
+- Jumlah customer  
+- Jumlah transaksi / invoice  
+- Produk terlaris  
+- Stok barang paling sedikit  
+- Laba bersih per periode  
+- Barang hampir kadaluarsa  
+
+## Manajemen Data Master
+- Kelola user (tambah, edit, hapus, role)  
+- Kelola kategori barang  
+- Kelola satuan barang  
+- Kelola produk / obat  
+- Kelola customer  
+- Kelola supplier  
+
+##  Transaksi
+- Transaksi penjualan  
+- Transaksi pembelian dari supplier  
+
+## Manajemen Stok
+- Stock opname  
+- Laporan obat hampir kadaluarsa  
+- Laporan obat kadaluarsa  
+
+## Laporan
+- Penjualan per periode  
+- Penjualan per kasir  
+- Penjualan per produk  
+- Produk terlaris  
+- Pembelian per periode  
+- Pembelian per supplier  
+- Data customer  
+- Stok barang  
+- Stok minimum  
+
+## Cetak
+- Cetak nota (printer thermal)  
+- Pengaturan ukuran struk  
+- Cetak ulang invoice  
+- Cetak barcode produk  
+
+## Sistem
+- Backup database  
+- Restore database  
+
+---
+
+# 2. Admin
+
+Admin membantu operasional toko.
+
+## Dashboard
+- Total barang terjual  
+- Jumlah produk  
+- Jumlah customer  
+- Jumlah transaksi  
+- Produk terlaris  
+- Stok barang paling sedikit  
+
+## 🗂️ Manajemen Data
+- Kelola kategori  
+- Kelola satuan  
+- Kelola produk  
+- Kelola customer  
+- Kelola supplier  
+
+## Transaksi
+- Pembelian barang dari supplier  
+
+## Manajemen Stok
+- Stock opname  
+- Laporan obat hampir kadaluarsa  
+
+## Laporan
+- Penjualan per periode  
+- Penjualan per produk  
+- Pembelian per periode  
+- Pembelian per supplier  
+- Data customer  
+- Stok barang  
+
+## Cetak
+- Cetak nota  
+- Pengaturan struk thermal  
+- Cetak barcode  
+
+---
+
+# 3. Kasir
+
+Kasir berfokus pada transaksi penjualan.
+
+##  Dashboard
+- Total barang terjual  
+- Jumlah produk  
+- Jumlah customer  
+- Jumlah transaksi  
+
+## Manajemen Data
+- Tambah & kelola customer  
+
+## Transaksi Penjualan
+- Input transaksi penjualan  
+- Scan / input barcode  
+- Input jumlah barang  
+- Diskon transaksi  
+- Pilih metode pembayaran (cash / transfer)  
+- Transaksi retail & grosir  
+- Simpan transaksi pending  
+- Cetak nota  
+
+## Laporan
+- Laporan penjualan pribadi  
+
+---
+
+# Fitur Utama Sistem
+
+- Multi-role user (Super Admin, Admin, Kasir)  
+- Manajemen produk & stok obat  
+- Monitoring kadaluarsa obat  
+- Transaksi penjualan & pembelian  
+- Laporan lengkap & terstruktur  
+- Cetak nota & barcode  
+- Backup & restore database  
+
+---
 
